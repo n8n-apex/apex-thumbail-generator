@@ -1,5 +1,4 @@
 # Aktuelle Aufgaben
 
-- [x] Podcast-Vorlagen prüfen und sechs Bildvarianten erstellen.
-- [x] Deutsche Beispieltitel mit maximal vier Wörtern ergänzen.
-- [x] Alle sechs Ergebnisse visuell prüfen und als Sammlung bereitstellen.
+- [x] Sechs Podcast-Thumbnails auf GEO und PR ausrichten, maximal vier Wörter.
+- [x] Ergebnisse prüfen und bestehende Sammlung ergänzen.
