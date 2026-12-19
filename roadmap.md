@@ -1,5 +1,5 @@
 # Aktuelle Aufgaben
 
-- [x] Je zehn minimalistische, filmische 16:9-Varianten aus den drei Originalfotos erstellen; Gesicht nicht neu generieren.
-- [x] Alle 30 Bilder auf Gesicht, Bildaufbau und lesbare Titel prüfen.
-- [x] Bilder zur bestehenden Workshop-Sammlung hinzufügen.
+- [x] Je sechs Varianten der beiden neuen Workshop-Vorlagen erstellen.
+- [x] Gesichter mit der gelieferten Vorlage vergleichen und alle zwölf Bilder prüfen.
+- [x] Geprüfte Varianten zur Workshop-Sammlung hinzufügen.
