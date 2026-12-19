@@ -1,4 +1,5 @@
 # Aktuelle Aufgaben
 
-- [x] Sechs minimalistische GEO-/PR-Thumbnails nach den neuen Referenzen erstellen: drei mit Ruben, drei mit Ruben und Jousef.
-- [x] Alle Bilder auf Personen, Titel und Lesbarkeit prüfen und zur Sammlung hinzufügen.
+- [x] Je zehn minimalistische, filmische 16:9-Varianten aus den drei Originalfotos erstellen; Gesicht nicht neu generieren.
+- [x] Alle 30 Bilder auf Gesicht, Bildaufbau und lesbare Titel prüfen.
+- [x] Bilder zur bestehenden Workshop-Sammlung hinzufügen.
