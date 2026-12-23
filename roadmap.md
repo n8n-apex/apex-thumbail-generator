@@ -1,5 +1,5 @@
 # Aktuelle Aufgaben
 
-- [x] Je sechs Varianten der beiden neuen Workshop-Vorlagen erstellen.
-- [x] Gesichter mit der gelieferten Vorlage vergleichen und alle zwölf Bilder prüfen.
-- [x] Geprüfte Varianten zur Workshop-Sammlung hinzufügen.
+- [x] Neun RS-Talk-EP.14-Varianten mit großer Schrift hinter dem Kopf erstellen.
+- [x] Alle Gesichter, Tiefenwirkung und Lesbarkeit prüfen.
+- [x] Korrigierte Varianten in der RS-Talk-Sammlung bereitstellen.
