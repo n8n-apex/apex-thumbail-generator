@@ -1,5 +1,5 @@
 # Aktuelle Aufgaben
 
-- [x] Neun EP.14-Varianten exakt nach der EP.13-Referenz setzen.
-- [x] Durchgehende Serifenschrift, Originalgesichter und Bildformat prüfen.
-- [x] Neue Varianten in der RS-Talk-Sammlung bereitstellen.
+- [x] RS-Talk-Thumbnails um Onepage und Airtable links sowie Perspective und APEX agencyOS rechts ergänzen.
+- [x] Pfeil von links nach rechts hinter der Person setzen; Gesicht und Titel freihalten.
+- [x] Alle Varianten prüfen und in der vorhandenen Sammlung bereitstellen.
