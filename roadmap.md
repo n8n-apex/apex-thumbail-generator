@@ -1,5 +1,5 @@
 # Aktuelle Aufgaben
 
-- [x] RS-Talk-Thumbnails um Onepage und Airtable links sowie Perspective und APEX agencyOS rechts ergänzen.
-- [x] Pfeil von links nach rechts hinter der Person setzen; Gesicht und Titel freihalten.
-- [x] Alle Varianten prüfen und in der vorhandenen Sammlung bereitstellen.
+- [x] Sechs Younes-Case-Study-Thumbnails in 16:9 gemäß den hochgeladenen KPI-Vorlagen erstellen.
+- [x] Gesichter, Lesbarkeit und Kennzahlen mit dem Transkript vergleichen.
+- [x] Geprüfte Bilder in Files und der Case-Study-Sammlung bereitstellen.
