@@ -1,5 +1,5 @@
 # Aktuelle Aufgaben
 
-- [x] Sechs Younes-Case-Study-Thumbnails in 16:9 gemäß den hochgeladenen KPI-Vorlagen erstellen.
-- [x] Gesichter, Lesbarkeit und Kennzahlen mit dem Transkript vergleichen.
-- [x] Geprüfte Bilder in Files und der Case-Study-Sammlung bereitstellen.
+- [x] 18 reduzierte Younes-Thumbnails mit einer Kennzahl und kurzer Aussage erstellen.
+- [x] Alle Varianten auf Schrift, Kennzahlen und Bildaufbau prüfen.
+- [x] Neue Serie in Files und der Case-Study-Sammlung bereitstellen.
