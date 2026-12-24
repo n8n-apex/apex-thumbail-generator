@@ -1,5 +1,5 @@
 # Aktuelle Aufgaben
 
-- [x] 18 reduzierte Younes-Thumbnails mit einer Kennzahl und kurzer Aussage erstellen.
-- [x] Alle Varianten auf Schrift, Kennzahlen und Bildaufbau prüfen.
-- [x] Neue Serie in Files und der Case-Study-Sammlung bereitstellen.
+- [x] 18 Younes-Thumbnails eng nach den drei erneut gelieferten Vorlagen erstellen.
+- [x] Schrift, Kennzahlen und alle Bildaufbauten prüfen.
+- [x] Neue Varianten in Files und bestehender Sammlung bereitstellen.
